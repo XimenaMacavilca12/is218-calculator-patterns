@@ -40,7 +40,7 @@ python -m pytest --cov=calculator --cov-report=term-missing --cov-fail-under=100
 
 Only the abstract execute() placeholder is excluded because it has no working logic. The tests run the actual entry point with simulated end-of-input.
 
-**Successful GitHub Actions run** — Replace this line with the link to the passing Calculator tests run.
+[Calculator tests · successful GitHub Actions run #2](https://github.com/XimenaMacavilca12/is218-calculator-patterns/actions/runs/49448980411)
 
 ## How the methods and patterns work
 
